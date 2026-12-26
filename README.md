@@ -144,12 +144,10 @@ lifeos_webui/
 ├── index.html
 ├── lifeos.html
 ├── main.py
-├── logs/
-│   └── daily.md
-├── README.md
-├── LifeOS-main.zip
-└── mistral-7b-instruct-v0.2.Q4_K_M.gguf
+└── README.md
 ```
+
+The GGUF model is not stored in this repository; `main.py` loads it from a local `MODEL_PATH`.
 
 ---
 
